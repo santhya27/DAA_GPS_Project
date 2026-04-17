@@ -24,5 +24,5 @@ Leveraging **Dijkstra’s Algorithm**, a fundamental greedy method technique, th
 
 **1. Clone the repository**
 ```bash
-git clone [https://github.com/santhya27/DAA_GPS_Project.git](https://github.com/santhya27/DAA_GPS_Project.git)
+git clone (https://github.com/santhya27/DAA_GPS_Project.git)
 cd DAA_GPS_Project
