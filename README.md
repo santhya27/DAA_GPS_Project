@@ -22,7 +22,7 @@ Leveraging **Dijkstra’s Algorithm**, a fundamental greedy method technique, th
 
 ## 🚀 How to Run Locally
 
-**1. Clone the repository**
+ **Clone the repository**
 ```bash
 git clone (https://github.com/santhya27/DAA_GPS_Project.git)
 cd DAA_GPS_Project
