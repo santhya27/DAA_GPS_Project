@@ -20,9 +20,3 @@ Leveraging **Dijkstra’s Algorithm**, a fundamental greedy method technique, th
 * **Time Complexity:** $O(V^2)$ (using Adjacency Matrix)
 * **Data Structures:** 2D Arrays (Adjacency Matrix), 1D Arrays (Distance, Parent tracking, Visited set)
 
-## 🚀 How to Run Locally
-
- **Clone the repository**
-```bash
-git clone (https://github.com/santhya27/DAA_GPS_Project.git)
-cd DAA_GPS_Project
